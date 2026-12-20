@@ -39,3 +39,28 @@ target/
 .DS_Store
 target/
 .DS_Store
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+
+# Certificates and private keys
+*.pem
+*.key
+
+# Build artifacts
+target/
+
+# Application logs
+*.log
+
+# Java heap dumps
+*.hprof
+
+# macOS files
+.DS_Store
+
+# IDE configuration
+.idea/
+.vscode/
