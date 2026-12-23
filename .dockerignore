@@ -1,0 +1,13 @@
+
+.git
+.gitignore
+.idea
+.vscode
+target
+*.log
+.DS_Store
+.env
+.env.*
+*.pem
+*.key
+*.hprof
